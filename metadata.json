@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기",
+  "description": "닉네임만 입력해 즐기는 10초 타임어택 두더지 잡기 웹 게임 (단일 index.html, Top 3 로컬 랭킹)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
